@@ -18,8 +18,7 @@ export default function ProductPage() {
     .then((data) => data.products);
   return (
     <Suspense fallback={<ProductListSkeleton />}>
-      <ProductCardListComponent product={productList} />
-      
+      <ProductCardListComponent product={productList} />     
     </Suspense>
   );
 }
